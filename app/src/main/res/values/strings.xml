@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">F.R.I.D.A.Y.</string>
+    <string name="accessibility_service_label">F.R.I.D.A.Y. Screen Control</string>
+    <string name="accessibility_service_description">Allows F.R.I.D.A.Y. to control screen navigation, scrolling, screenshots, phone lock, reading text, and WhatsApp auto-send completely offline.</string>
+</resources>
